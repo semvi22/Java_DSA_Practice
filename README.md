@@ -1,2 +1,23 @@
 # Java_DSA_Practice
-Java programming practice from basics to advanced, including number problems, patterns, strings, arrays, and DSA. Solutions with explanations to improve problem-solving and prepare for coding interviews.
+This repository contains my Java programming practice as I learn Java from the fundamentals to Data Structures and Algorithms.
+
+Topics Covered
+
+- Java Basics
+- Number Problems
+- Mathematical Problems
+- Pattern Printing
+- String Manipulation
+- Arrays
+- Searching and Sorting
+- Recursion
+- DSA Problems
+
+Goals
+
+- Improve problem-solving skills
+- Strengthen Java fundamentals
+- Prepare for coding interviews
+- Practice writing clean and understandable code
+
+I regularly update this repository with new problems and solutions.
